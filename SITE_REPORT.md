@@ -1,6 +1,6 @@
 # Site Doctor report
 
-Run: 2026-12-17T09:51:29Z
+Run: 2026-12-17T16:36:01Z
 
 Live products: 73  |  Live guides: 33  |  Redirected pages: 39
 
